@@ -1,3 +1,7 @@
+/*
+Yail Salem
+Leon Mavrin
+50/1*/
 const data = {
   products: [
     { id: 1, name: "Laptop", price: 1000, stock: 15 },
